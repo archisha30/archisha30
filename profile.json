@@ -1,0 +1,23 @@
+{
+  "username": "archisha30",
+  "name": "Aashi",
+  "accent": "#d7ff3c",
+  "roles": ["Student at Polaris", "Full-stack web developer", "Open source contributor"],
+  "chips": ["@archisha30", "Bangalore"],
+  "headlines": [
+    "I build web apps that solve real problems on campus and at home.",
+    "Built CampusMarket and Odhu.",
+    "Learning open source with Kthena, OpenEverest and Volcano."
+  ],
+  "about": "Student at Polaris School of Technology in Bangalore. I build full-stack apps with React, FastAPI and Postgres: a marketplace for verified students, and a voice app that reads bills out loud for elderly people.",
+  "now": "contributing to cloud-native open source projects.",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "archisha30", "url": "https://github.com/archisha30"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "campusmarketplace", "description": "A marketplace where verified students buy, sell, rent and share campus essentials.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "odhu", "description": "Photograph a bill or letter and hear it explained in Kannada, Hindi or English.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["py", "js", "ts", "react", "html", "css", "tailwind", "vite", "fastapi", "postgres", "supabase", "docker"]
+}
